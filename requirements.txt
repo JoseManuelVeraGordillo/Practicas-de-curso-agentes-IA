@@ -1,0 +1,6 @@
+google-genai==3.9.0
+langchain-core==1.9.3
+langchain-google-genai==4.6.0
+langchain-protocol==0.0.22
+python-dotenv==1.2.4
+streamlit==1.68.0
