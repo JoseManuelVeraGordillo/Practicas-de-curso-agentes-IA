@@ -1,12 +1,11 @@
-from langchain_core.prompts import PromptTemplate
+from langchain_core.prompts import ChatPromptTemplate
 
-template = "Eres un experto en marketing. Sugiere un slogan para un producto {producto}"
+prompt = ChatPromptTemplate.from_messages([
+    ("system", "Eres un experto en marketing."),
+    ("human", "Sugiere un slogan para un producto {producto}"),
+])
 
-prompt = PromptTemplate(
-    template=template,
-    input_variables=["producto"]
-)   
+mensajes = prompt.format_messages(producto="zapatos")
 
-prompt_lleno = prompt.format(producto="zapatos")
-
-print(prompt_lleno)
+for m in mensajes:
+    print(f"{m.type}: {m.content}")

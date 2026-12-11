@@ -1,15 +1,14 @@
 from dotenv import load_dotenv
 from langchain_google_genai import ChatGoogleGenerativeAI
-from langchain_core.prompts import PromptTemplate
+from langchain_core.prompts import ChatPromptTemplate
 
 load_dotenv()
 
 chat =ChatGoogleGenerativeAI(model="gemini-3.5-flash-lite")
-#plantilla = PromptTemplate(input_variables=["nombre"], template="Saluda al usuario con su nombre. \nNombre del usuario: {nombre}\nAsistente:")
-plantilla=PromptTemplate(
-    input_variables=["nombre"],
-    template="Saluda al usuario con su nombre. \nNombre del usuario: {nombre}\nAsistente:"  
-)   
+plantilla = ChatPromptTemplate.from_messages([
+    ("system", "Saluda al usuario con su nombre."),
+    ("human", "Nombre del usuario: {nombre}"),
+])
 #para usar la cadena con la plantilla y el modelo
 chain = plantilla | chat
 
