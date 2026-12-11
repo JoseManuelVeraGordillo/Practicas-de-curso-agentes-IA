@@ -9,4 +9,4 @@ Ejercicios del curso de LangChain con Gemini y OpenAI.
 ## Uso
 1. Crea un entorno virtual e instala dependencias: `pip install -r requirements.txt`
 2. Copia `.env.example` a `.env` y rellena tu `GOOGLE_API_KEY`.
-3. Ejecuta el chatbot: `streamlit run "Tema 1/streamlif_chatbot.py"`
+3. Ejecuta el chatbot: `streamlit run "Tema 1/chatbot.py"`
