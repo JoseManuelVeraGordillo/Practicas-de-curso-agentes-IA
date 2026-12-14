@@ -36,7 +36,7 @@ mensajes = chat_prompt.format_messages(ejemplos=ejemplos_sentimientos, texto_usu
 # enumerate da el número de posición (i) junto a cada mensaje (m); empieza en 0, por eso mostramos i+1
 for i, m in enumerate(mensajes):
     # __class__.__name__ es el nombre de la clase del mensaje (SystemMessage, HumanMessage, AIMessage)
-    print(f"Mensaje {i+1} - {m.__class__.__name__}):")
+    print(f"Mensaje {i+1} - {m.__class__.__name__}:")
     # Texto del mensaje
     print(m.content)
     # "-"*40 repite el guion 40 veces: una línea separadora

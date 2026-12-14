@@ -18,4 +18,4 @@ print("Pregunta: "+ pregunta)
 respuesta = llm.invoke(pregunta)
 
 # .text extrae solo el texto de la respuesta
-print("Repuesta: "+ respuesta.text)
+print("Respuesta: "+ respuesta.text)
